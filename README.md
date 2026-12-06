@@ -16,7 +16,7 @@
   <a href="data/sources.md"><img src="https://img.shields.io/badge/data-public%20sources%20%2B%20checksums-5b8c85.svg" alt="Data provenance"/></a>
   <a href="CITATION.cff"><img src="https://img.shields.io/badge/citation-CITATION.cff-blue.svg" alt="Citation metadata"/></a>
   <a href="docs/LICENSE_AND_USAGE.md"><img src="https://img.shields.io/badge/license-usage%20notes-lightgrey.svg" alt="License and usage notes"/></a>
-  <img src="https://img.shields.io/badge/status-manuscript%20submission-orange.svg" alt="Submission status"/>
+  <img src="https://img.shields.io/badge/artifact-public%20reproducibility-blue" alt="Public reproducibility companion"/>
 </p>
 
 <p align="center">
